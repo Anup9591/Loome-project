@@ -1,0 +1,213 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+    background-color:  #f8f4f0;
+}
+
+header{
+    display: flex;
+    justify-content: space-around;
+    height: 70px;
+    align-items: center;
+}
+
+.nav-menu a{
+   margin:10px;
+   text-decoration: none;
+   color: black;
+}
+
+#cart{
+    width: 24px;
+}
+#menuicon{
+    width: 20px;
+}
+
+#cartbut{
+    border-radius: 50%;
+    overflow: hidden;
+    border: none;
+}
+
+button{
+   margin: 10px;
+    background: transparent;
+    border: none;
+}
+
+.product-details img{
+    width: 60px;
+}
+
+.color-selection{
+    display: flex;
+    gap: 20px;
+}
+.circle{
+    height: 17px;
+    width: 17px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.green{background-color: green;}
+.cream{background-color: crimson;}
+.pink{background-color: pink;}
+
+.product-details{  
+    display: flex;
+    flex-direction: column;
+    margin:10px 40px;
+    gap: 10px;
+    width: 30%;
+}
+.product-details p{
+    font-size: 15px;
+}
+.logo{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-size: 13px;
+}
+.product-text h1{
+     margin-bottom: 20px;
+     font-size: 110px;
+     line-height: 70px;
+     font-weight: 500;
+}
+
+.product-text p{
+    margin-bottom: 30px;
+    width: 250px;
+    font-size: 16px;
+}
+.color-selection span{
+    font-weight: 900;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+.details h2{
+    font-size: 25px;
+    margin-bottom: 4px;   
+}
+.details p{
+    font-size: 16px;
+    width: 270px;
+}
+
+main{
+    display: flex;
+    height: 70%;
+}
+.main-image{
+    position:relative;
+    width: 50%;
+    
+}
+
+.main-image span{
+    font-size: 30px;
+    position:absolute;
+    display: inline-block;
+    transform: rotate(270deg);
+    bottom: 130px;
+}
+.img{
+    height: 95%;
+    position: absolute;
+    width: 70%;
+    background-image: url("lady.jpg");
+    left: 165px;
+    top: 20px;
+    background-size: cover;
+    border-radius: 20px;
+}
+
+.product-images{
+    width: 15%;
+    height: 95%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 30px;
+}
+.ima{
+    height: 90px;
+    width: 90px;
+     background-size: cover; 
+    border-radius: 20px;
+}
+.lady{background-image: url("lady.jpg"); border: 2px solid black; }
+.purse{background-image: url("bag.jpg");}
+.shall{background-image: url("shawl.jpg");}
+.cotton{background-image: url("cot.jpg");}
+
+.star{
+    display: flex;
+    position: absolute;
+    height: 40px;
+    width: 180px;
+    background-color: antiquewhite;
+    margin-top: 1px;
+    right: 20px;
+    top: 20px;
+    border-radius: 10px;
+    align-items: center;
+    gap: 8px;
+    padding-left: 5px;
+    background-color: transparent;
+    color: white;
+}
+.star1{
+    height: 15px;
+    width: 15px;
+    background-image: url("star1.jpg");
+    background-size: cover;
+    background-color: transparent;
+    border-radius: 20px;
+}
+
+.foot{
+    height: 40px;
+    width: 40px;
+    margin-bottom: 05px;
+}
+
+.footer-info{
+    display: flex;
+    margin-top: 30px;
+    margin-left: 100px;
+    gap: 50px;
+}
+
+.cotton1dd{background-image:url("download.jpg");
+background-size: cover;}
+
+.le{
+    width: 10px;
+    text-align: center;
+}
+.soft{background-image:url("download.jpg");
+background-size: cover;}
+
+.sof{
+    width: 100px;
+    
+}
+.weave{background-image: url("wea.jpg");background-size: cover;}
+.weave1{
+    width: 80px;
+    
+    
+}
+.le, .sof{
+    padding-right:70px ;
+    border-right:1px solid black ;
+}
